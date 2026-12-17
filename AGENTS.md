@@ -35,10 +35,10 @@ features = create_features(
     },
 )
 
-features.can_access("use-mcp", user)          # entitlement
-features.try_consume("ai-tokens", user, 40)   # atomic check-and-increment
-features.remaining("ai-tokens", user)         # None = unlimited
-features.explain("ai-tokens", user)           # AccessResult(...)
+features.can_access("use-mcp", user)  # entitlement
+features.try_consume("ai-tokens", user, 40)  # atomic check-and-increment
+features.remaining("ai-tokens", user)  # None = unlimited
+features.explain("ai-tokens", user)  # AccessResult(...)
 ```
 
 - **Async hosts:** every method has an `a`-prefixed twin (`acan_access`,
