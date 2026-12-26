@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fancy-features"
-version = "0.2.0"
+version = "0.2.1"
 description = "Headless feature management and metered-resource gating - feature flags, feature groups, quotas and billing-period usage. The Python twin of PHP particle-academy/laravel-fms and Node @particle-academy/fancy-features, and the owner of the shared feature contract fancy-catalog consumes."
 readme = "README.md"
 # 3.11, not the modal 3.10: 3.10 reaches end of life on 2026-10-31, and a floor
