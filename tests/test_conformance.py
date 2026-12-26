@@ -57,7 +57,7 @@ SUITE = "shared/feature-entitlement"
 # would be the prompt; in practice a build sat red for weeks, for a reason no
 # commit here caused, and nobody read it. Move the pin and the ref together;
 # test_ci_checks_out_the_fixture_tag_this_suite_pins fails otherwise.
-PINNED_SUITE_VERSION = "0.64.0"
+PINNED_SUITE_VERSION = "0.69.0"
 
 _IMPL = {
     "entitled": lambda i: entitled(i["enabled"], i["type"], i["includedQuantity"], i["used"]),

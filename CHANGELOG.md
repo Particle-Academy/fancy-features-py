@@ -10,6 +10,7 @@ version number is not a promise it can yet keep; the entries are.
 
 ### Changed
 
+- Tests: the fancy-conformance pin moved from 0.64.0 to 0.69.0 (dev-only). No runtime change; nothing to do.
 - CI: the fancy-conformance pin moved v0.62.0 to v0.64.0 (CI checkout ref and `PINNED_SUITE_VERSION`). CI-only; no runtime change, nothing to do.
 
 - CI: the `AGENTS.md` quick-start example is formatted the way `ruff format --check` now requires (comment spacing only). The Lint step had failed on it since at least 2026-11-19, which skipped every Test step after it. Docs-only; nothing to do.
